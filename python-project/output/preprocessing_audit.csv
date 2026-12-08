@@ -1,0 +1,8 @@
+Metric,Value
+Raw rows,324
+Raw columns,18
+Exact duplicate rows removed,14
+Cleaned rows,310
+Cleaned columns,19
+Missing cells before cleaning,229
+Missing cells after cleaning,0

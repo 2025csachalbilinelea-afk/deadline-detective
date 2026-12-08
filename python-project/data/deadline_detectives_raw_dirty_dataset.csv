@@ -1,0 +1,325 @@
+Respondent_ID,Study_Year,Branch,Assignment_Type,Difficulty,Importance,Time_Given_Days,Started_Days_Before_Deadline,Preparation_Hours,Workload,Planning_Habit,Distraction_Level,Daily_Screen_Time,Sleep_Duration,Peer_Group_Effect,Main_Delay_Reason,Submitted_Late,Submission_Timing_Days_Relative_to_Deadline
+SD001,3rd Year,Mechanical/Civil,,Moderate,Medium,14.0,2.0,2.4,Moderate,Sometimes plan,High,4–6 hours,6–8 hours,,,Yes,0
+SD002,2nd Year,CSE/IT,Presentation,Moderate,Medium,5.0,2.0,7.6,High,Sometimes plan,Low,Above 6 hours,6–8 hours,Neutral,Low motivation,Yes,0
+SD003,4th Year,ECE/EEE,Group Assignment,Easy,High,5.0,5.0,5.2,Moderate,Usually plan,High,Above 6 hours,5–6 hours,Positive,Low motivation,No,4
+SD004,3rd Year,ECE/EEE,Lab Record,Moderate,High,14.0,0.0,5.4,Moderate,Sometimes plan,High,Above 6 hours,6–8 hours,Neutral,Low motivation,Yes,0
+SD005, FIRST YEAR ,Mechanical/Civil,Group Assignment,Difficult,Low,10.0,1.0,6.0,High,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Positive,Poor planning,No,4
+SD006,4th Year,CSE/IT,Presentation,Moderate,Low,2.0,0.0,2.8,Moderate,Sometimes plan,High,2–4 hours,6–8 hours,Neutral,Poor planning,Yess,0
+SD007,,CSE/IT,Group Assignment,Moderate,High,2.0,1.0,6.4,High,Usually plan,High,4–6 hours,Above 8 hours,Neutral,Low motivation,,1
+SD008,3rd Year,ECE/EEE,Programming,Easy,Medium,2.0,1.0,2.0,Moderate,,High,2–4 hours,5–6 hours,Good,Poor planning,No,0
+SD009,1st Year,CSE/IT,Presentation,Moderate,Medium,7.0,1.0,,Moderate,Sometimes plan,Moderate,2–4 hours,5–6 hours,Positive,Social media / phone,Yes,0
+SD010,,CSE/IT,Theory/Written,Moderate,Medium,2.0,0.0,10.3,High,Usually plan,Low,Above 6 hours,6–8 hours,Neutral,High workload,Yes,0
+SD011,2nd Year,,Lab Record,,High,14.0,2.0,6.1,Low,,Moderate,4–6 hours,Above 8 hours,Positive,Poor planning,Yess,0
+SD012,4th Year,CSE/IT,Lab Record,Difficult,High,14.0,0.0,10.8,Low,Sometimes plan,Moderate,Above 6 hours,,Negative / delays,Poor planning,Yes,-1
+SD013,3rd Year,CSE/IT,Group Assignment,Difficult,Medium,7.0,1.0,3.6,Moderate,Sometimes plan,Low,4–6 hours,5–6 hours,Neutral,Waiting for group members,No,0
+SD014,4th Year,CSE/IT,Group Assignment,Difficult,Medium,7.0,2.0,7.2,High,Usually plan,Moderate,4–6 hours,Below 5 hours,Neutral,Low motivation,Yes,0
+SD015,2nd Year,CSE/IT,Theory/Written,Difficult,Medium,5.0,0.0,5.7,High,Rarely plan,Low,4–6 hours,6–8 hours,Positive,Low motivation,Yes,0
+SD016,1st Year,CSE/IT,Presentation,Difficult,Medium,2.0,,0.0,Moderate,Sometimes plan,High,2–4 hours,5–6 hours,Neutral,Social media / phone,Yes,0
+SD017,3rd Year,CSE/IT,Presentation,Easy,Medium,0.0,1.0,0.6,Low,Rarely plan,medium-ish,2–4 hours,6–8 hours,,Poor planning,Yes,-1
+SD018,1st Year,ECE/EEE,Theory/Written,Easy,Medium,3.0,0.0,,High,Sometimes plan,Low,4–6 hours,,Positive,Social media / phone,No,4
+SD019,4th Year,CSE/IT,Programming,Moderate,High,3.0,3.0,2.9,,Sometimes plan,Low,Below 2 hours,Below 5 hours,Positive,Social media / phone,No,3
+SD020,3rd Year,Other,Programming,Moderate,Low,5.0,1.0,4.5,Low,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Positive,Poor planning,Yes,0
+SD021,3rd Year,Other,Presentation,Easy,Low,2.0,1.0,12.4,Moderate,Rarely plan,Moderate,2–4 hours,6–8 hours,Neutral,Task difficulty,No,2
+SD022,2nd Year,ECE/EEE,Theory/Written,Difficult,Medium,7.0,4.0,-2.0, MODERATE,Sometimes plan,Low,2–4 hours,6–8 hours,Neutral,Waiting for group members,No,4
+SD023,4th Year,CSE/IT,Group Assignment,Moderate,High,7.0,0.0,5.6,High,Sometimes plan,Moderate,Above 6 hours,5–6 hours,Neutral,High workload,No,4
+SD024,4th Year,ECE/EEE,Theory/Written,Moderate,High,10.0,2.0,,High,Sometimes plan,Moderate,2–4 hours,6–8 hours,,Social media / phone,Yes,0
+SD025,3rd Year,Mechanical/Civil,Group Assignment,Easy,Medium,7.0,1.0,,Moderate,Sometimes plan,medium-ish,Above 6 hours,5–6 hours,Positive,Social media / phone,Yess,0
+SD026,1st Year,ECE/EEE,Theory/Written,Moderate,High,10.0,7.0,7.1,Low,usually plan ,Moderate,4–6 hours,6–8 hours,Positive,Poor planning,No,1
+SD027,2nd Year,,Presentation,Easy,Medium,,,4.7,Moderate,Sometimes plan,Moderate,Below 2 hours,6–8 hours,Positive,Poor planning,No,4
+ SD028 ,1st Year,ECE/EEE,Programming,Difficult,Medium,10.0,1.0,6.3,Moderate,Sometimes plan,medium-ish,4–6 hours,Below 5 hours,Negative / delays,High workload,No,3
+SD029,1st Year,ECE/EEE,Lab Record,Moderate,High,7.0,3.0,4.8,Low,Rarely plan,Low,4–6 hours,5–6 hours,Neutral,Social media / phone,No,4
+SD030,3rd Year,CSE/IT,Presentation,,Low,5.0,0.0,,Moderate,Sometimes plan,Low,Above 6 hours,Above 8 hours,Neutral,High workload,Yes,-1
+SD031,3rd Year,Mechanical/Civil,Group Assignment,Moderate,Medium,14.0,2.0,99.0,Moderate,Sometimes plan,Moderate,Above 6 hours,Below 5 hours,Neutral,Low motivation,No,4
+SD032,4th Year,CSE/IT,,Moderate,Medium,5.0,2.0,,Low,Rarely plan,High,,5–6 hours,Positive,Poor planning,No,3
+SD033,2nd Year,ECE/EEE,Programming,Moderate,Medium,2.0,2.0,,Moderate,Sometimes plan,High,4–6 hours,6–8 hours,Positive,Poor planning,Yes,0
+SD034,2nd Year,Mechanical/Civil,Theory/Written,Difficult,High,5.0,0.0,5.2,Moderate,Usually plan,High,2–4 hours,5–6 hours,Positive,Poor planning,No,0
+SD035,2nd Year,CSE/IT,Programming,difficult ,Medium,5.0,4.0,8.6,Low,Usually plan,Moderate,4–6 hours,5–6 hours,Negative / delays,Poor planning,No,2
+SD036,1st Year,ECE/EEE,PROGRAMMING ,Moderate,Low,5.0,1.0,4.3,Moderate,Usually plan,Moderate,Above 6 hours,6–8 hours,Neutral,High workload,No,3
+SD037,1st Year,CSE/IT,Lab Record,Difficult,Medium,7.0,0.0,5.4,High,Usually plan,Moderate,4–6 hours,5–6 hours,Neutral,Task difficulty,Yes,0
+SD038,2nd Year,Mechanical/Civil,Lab Record,Easy,Medium,14.0,,4.1,High,Sometimes plan,High,4–6 hours,6–8 hours,Positive,Low motivation,No,4
+SD039,1st Year,CSE/IT,Presentation,Difficult,Medium,5.0,0.0,4.9,High,Rarely plan,High,4–6 hours,6–8 hours,Good,High workload,No,1
+SD040,3rd Year,Other,Group Assignment,Easy,Medium,7.0,0.0,12.3,Moderate,Sometimes plan,High,,6–8 hours,Neutral,Social media / phone,Yes,0
+SD041,2nd Year,CSE/IT,Presentation,Moderate,High,5.0,0.0,11.9,High,Usually plan,High,Above 6 hours,Below 5 hours,Neutral,Poor planning,Yes,-1
+SD042,4th Year,Other,Presentation,difficult ,Medium,10.0,1.0,13.0,Moderate,Sometimes plan,Moderate,2–4 hours,6–8 hours,Negative / delays,Social media / phone,Yes,0
+SD043,3rd Year,Mechanical/Civil,Programming,Easy,Medium,3.0,1.0,4.6,Moderate,Usually plan,High,2–4 hours,5–6 hours,Neutral,Social media / phone,Yes,0
+SD044,2nd Year,ECE/EEE,Programming,Moderate,Low,3.0,1.0,3.0,Low,Rarely plan,High,4–6 hours,6–8 hours,Neutral,Low motivation,Yes,0
+SD045,4th Year,Mechanical/Civil,Lab Record,,Medium,7.0,1.0,7.5,Moderate,Usually plan,Moderate,4–6 hours,5–6 hours,Neutral,Social media / phone,Yes,-1
+SD046,3rd Year,Mechanical/Civil,Group Assignment,Moderate,Medium,7.0,,3.6,Moderate,Sometimes plan,High,4–6 hours,6–8 hours,Negative / delays,Poor planning,Yess,0
+SD047,2nd Year,Other,Programming,Moderate,High,10.0,8.0,7.9,Moderate,Sometimes plan,Low,Below 2 hours,5–6 hours,Neutral,Social media / phone,Yes,0
+SD048,2nd Year,CSE/IT,Theory/Written,Difficult,Medium,7.0,0.0,4.2,High,Sometimes plan,,,5–6 hours,Neutral,Poor planning,Yes,0
+SD049,3rd Year,ECE/EEE,Lab Record,Difficult,High,10.0,0.0,,Moderate,Sometimes plan,,4–6 hours,6–8 hours,Negative / delays,Low motivation,No,0
+SD050,1st Year,CSE/IT,Programming,Moderate,High,5.0,0.0,8.5,Moderate,Rarely plan,Low,4–6 hours,Below 5 hours,Positive,Poor planning,Yes,0
+SD051,1st Year,ECE/EEE,Theory/Written,Moderate,Low,2.0,1.0,3.8,Low,usually plan ,Moderate,4–6 hours,5–6 hours,Negative / delays,Poor planning,No,3
+SD052,1st Year,CSE/IT,Group Assignment,Moderate,Low,3.0,3.0,3.7,Moderate,Rarely plan,Low,4–6 hours,6–8 hours,Positive,Poor planning,No,2
+SD053,3rd Year,ECE/EEE,Lab Record,Moderate,Low,2.0,1.0,1.7,Moderate,Sometimes plan,High,4–6 hours,6–8 hours,Neutral,Task difficulty,Yes,0
+SD054,3rd Year,ECE/EEE,Programming,Easy,High,5.0,,2.2, MODERATE,Rarely plan,High,Above 6 hours,Below 5 hours,,,Yess,0
+SD055,3rd Year,CSE/IT,Group Assignment,difficult ,Medium,7.0,0.0,6.6,Moderate,Rarely plan,Moderate,4–6 hours,6–8 hours,Neutral,High workload,Yes,0
+SD056,,ECE/EEE,Theory/Written,Difficult,High,5.0,0.0,7.1,High,Rarely plan,High,4–6 hours,6–8 hours,Neutral,Social media / phone,Yes,0
+SD057,2nd Year,Mechanical/Civil,Group Assignment,Difficult,High,7.0,3.0,7.6,,Usually plan,Low,4–6 hours,6–8 hours,Neutral,Poor planning,No,3
+SD058,3rd Year,Mechanical/Civil,,Moderate,High,7.0,3.0,1.4,,Sometimes plan,,2–4 hours,6–8 hours,Positive,Low motivation,Yes,0
+SD059,1st Year,ECE/EEE,Lab Record,Moderate,Medium,7.0,5.0,3.6,Moderate,Usually plan,Moderate,,6–8 hours,Positive,Poor planning,No,3
+SD060,1st Year,ECE/EEE,Theory/Written,Moderate,High,7.0,7.0,1.9,High,Usually plan,Low,4–6 hours,6–8 hours,Positive,Poor planning,No,2
+SD061,3rd Year,Other,Theory/Written,Moderate,Low,5.0,0.0,5.1,High,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Neutral,High workload,Yes,-1
+SD062,2nd Year,CSE/IT,Group Assignment,Moderate,Medium,5.0,1.0,1.6,,Rarely plan,Moderate,4–6 hours,Above 8 hours,Neutral,Poor planning,No,4
+SD063,3rd Year,CSE/IT,Programming,Easy,Medium,,0.0,1.5,High,,Moderate,2–4 hours,Below 5 hours,Positive,Poor planning,Yes,0
+SD064,3rd Year,CSE/IT,PROGRAMMING ,Easy,High,7.0,1.0,6.3,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Negative / delays,Task difficulty,Yes,0
+SD065,3rd Year,ECE/EEE,Theory/Written,Difficult,Medium,5.0,0.0,4.5,High,Sometimes plan,High,2–4 hours,Below 5 hours,,Social media / phone,No,4
+SD066,3rd Year,CSE/IT,Lab Record,,High,5.0,1.0,9.5,Moderate,Rarely plan,Moderate,Above 6 hours,Above 8 hours,Neutral,Poor planning,Yes,0
+SD067,3rd Year,Mechanical/Civil,Presentation,Difficult,Medium,7.0,1.0,,,Rarely plan,High,Above 6 hours,6–8 hours,Neutral,,Yes,0
+SD068,2nd Year,ECE/EEE,Group Assignment,Easy,High,7.0,7.0,3.1,Low,Usually plan,Moderate,4–6 hours,6–8 hours,Positive,Task difficulty,No,2
+SD069,1st Year,CSE/IT,Theory/Written,Moderate,Medium,3.0,0.0,7.6,Moderate,Sometimes plan,medium-ish,,6–8 hours,Neutral,Poor planning,Yes,0
+SD070,2nd Year,Other,Theory/Written,Moderate,Medium,7.0,1.0,4.0, MODERATE,Rarely plan,Moderate,2–4 hours,Above 8 hours,Neutral,Poor planning,No,4
+SD071,1st Year,Mechanical/Civil,Programming,Moderate,High,14.0,9.0,6.7,Moderate,Sometimes plan,Moderate,4–6 hours,5–6 hours,,High workload,No,3
+SD072,,CSE/IT,Lab Record,Easy,Medium,2.0,0.0,2.2,Moderate,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Negative / delays,High workload,Yes,0
+SD073,4th Year,CSE/IT,Group Assignment,Easy,Medium,10.0,3.0,7.2,Moderate,Rarely plan,Moderate,4–6 hours,6–8 hours,Negative / delays,Waiting for group members,No,1
+SD074,1st Year,CSE/IT,Lab Record,Difficult,Medium,3.0,0.0,2.9,High,Rarely plan,Low,4–6 hours,Below 5 hours,Neutral,,No,1
+SD075,1st Year,CSE/IT,Lab Record,Moderate,Medium,7.0,0.0,2.2,Low,Rarely plan,Moderate,4–6 hours,6–8 hours,Negative / delays,,,4
+SD076,2nd Year,,Theory/Written,Moderate,Medium,5.0,0.0,,Moderate,Rarely plan,medium-ish,Below 2 hours,5–6 hours,Negative / delays,Social media / phone,Yes,0
+SD077,2nd Year,Other,Group Assignment,Moderate,Medium,2.0,0.0,3.0,High,Usually plan,Moderate,2–4 hours,6–8 hours,Positive,High workload,Yes,-1
+SD078,3rd Year,CSE/IT,Theory/Written,Moderate,Low,14.0,0.0,5.4,High,Sometimes plan,,2–4 hours,6–8 hours,Neutral,Poor planning,No,2
+SD079,3rd Year,CSE/IT,Programming,Moderate,High,7.0,,4.4,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Neutral,High workload,Yes,0
+SD080,3rd Year,Mechanical/Civil,,,Medium,14.0,0.0,6.8,High,Sometimes plan,High,Above 6 hours,Below 5 hours,Positive,Poor planning,Yes,0
+SD081,3rd Year,ECE/EEE,Programming,Difficult,Medium,5.0,0.0,9.9,High,Sometimes plan,High,4–6 hours,Below 5 hours,Good,Task difficulty,No,3
+SD082,2nd Year,Other,Programming,Difficult,Medium,10.0,0.0,2.8,Moderate,Sometimes plan,High,2–4 hours,Below 5 hours,Positive,Low motivation,Yes,0
+SD083,4th Year,Mechanical/Civil,Programming,Difficult,Medium,14.0,7.0,10.5,Moderate,Sometimes plan,High,2–4 hours,6–8 hours,Neutral,Social media / phone,Yes,0
+SD084, FIRST YEAR ,CSE/IT,Theory/Written,Moderate,High,7.0,2.0,3.9,Moderate,Sometimes plan,Low,2–4 hours,5–6 hours,,Waiting for group members,Yes,-2
+SD085, FIRST YEAR ,CSE/IT,,Easy,High,5.0,1.0,10.9,Moderate,Sometimes plan,Moderate,Above 6 hours,5–6 hours,Neutral,Waiting for group members,Yes,0
+SD086,1st Year,Other,Theory/Written,Difficult,High,7.0,0.0,4.1,High,Sometimes plan,Low,4–6 hours,6–8 hours,Positive,Poor planning,Yes,-1
+SD087,3rd Year,Mechanical/Civil,Theory/Written,Moderate,Medium,7.0,4.0,1.3,Moderate,usually plan ,High,,6–8 hours,Positive,Social media / phone,No,1
+SD088,2nd Year,Other,Group Assignment,Easy,Medium,14.0,5.0,5.7,Moderate,Usually plan,Moderate,Above 6 hours,6–8 hours,,High workload,Yes,-2
+SD089,1st Year,CSE/IT,,Moderate,Medium,7.0,0.0,6.2,Moderate,Rarely plan,Moderate,2–4 hours,Above 8 hours,Neutral,Poor planning,Yes,0
+SD090,2nd Year,Mechanical/Civil,Theory/Written,Difficult,Medium,5.0,2.0,3.5,Low,Sometimes plan,High,4–6 hours,5–6 hours,Negative / delays,Social media / phone,Yes,0
+SD091,1st Year,ECE/EEE,Theory/Written,Moderate,Medium,3.0,1.0,2.4,Low,,Low,Above 6 hours,6–8 hours,Negative / delays,Poor planning,No,2
+ SD092 ,3rd Year,CSE/IT,Group Assignment,Difficult,High,7.0,0.0,8.4,Low,Rarely plan,Moderate,4–6 hours,Below 5 hours,Negative / delays,Waiting for group members,Yes,0
+SD093,2nd Year,ECE/EEE,Programming,Difficult,Medium,14.0,0.0,,High,Sometimes plan,High,Below 2 hours,6–8 hours,Negative / delays,Social media / phone,No,4
+SD094,2nd Year,ECE/EEE,Theory/Written,Moderate,Medium,2.0,0.0,3.7,Moderate,Usually plan,Low,Above 6 hours,Above 8 hours,Negative / delays,Task difficulty,No,0
+SD095,2nd Year,CSE/IT,Group Assignment,difficult ,Medium,10.0,1.0,7.2,High,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Neutral,Social media / phone,Yes,0
+SD096,3rd Year,CSE/IT,Theory/Written,Moderate,Medium,14.0,13.0,5.2,Moderate,Usually plan,High,4–6 hours,6–8 hours,Positive,Poor planning,No,1
+SD097,2nd Year,Mechanical/Civil,Presentation,Moderate,Low,2.0,1.0,,Low,Sometimes plan,Low,4–6 hours,6–8 hours,Positive,Low motivation,Yes,0
+SD098,1st Year,CSE/IT,Lab Record,Easy,Medium,3.0,1.0,6.7,Low,Sometimes plan,Moderate,,5–6 hours,Neutral,Poor planning,No,2
+SD099,1st Year,CSE/IT,Lab Record,difficult ,High,7.0,3.0,7.9,High,Usually plan,medium-ish,Above 6 hours,6–8 hours,Positive,Poor planning,No,4
+SD100,4th Year,CSE/IT,Theory/Written,Moderate,Medium,7.0,3.0,4.5,Moderate,Usually plan,High,4–6 hours,6–8 hours,Positive,Social media / phone,No,1
+SD101,4th Year,CSE/IT,Programming,Easy,Medium,2.0,0.0,6.4,High,Sometimes plan,Low,Below 2 hours,Above 8 hours,Negative / delays,High workload,No,4
+SD102,3rd Year,Other,Theory/Written,Moderate,Medium,10.0,7.0,12.5,Low,Usually plan,High,4–6 hours,6–8 hours,Good,Social media / phone,No,1
+SD103,2nd Year,Mechanical/Civil,Programming,Easy,High,7.0,45.0,1.6,Moderate,Rarely plan,High,Above 6 hours,Below 5 hours,Negative / delays,Poor planning,Yes,-2
+SD104,4th Year,CSE/IT,Group Assignment,Easy,Medium,14.0,8.0,3.1,High,Usually plan,Moderate,Above 6 hours,6–8 hours,Neutral,Social media / phone,Yes,0
+SD105,3rd Year,Other,Theory/Written,Moderate,High,10.0,5.0,3.9,Moderate,Sometimes plan,medium-ish,2–4 hours,,Neutral,Poor planning,,3
+SD106,3rd Year,Mechanical/Civil,Lab Record,Moderate,High,10.0,7.0,,Moderate,Sometimes plan,Moderate,Below 2 hours,5–6 hours,Neutral,Poor planning,No,1
+SD107,2nd Year,CSE/IT,Presentation,Difficult,Medium,7.0,0.0,4.3,High,Sometimes plan,High,Above 6 hours,5–6 hours,Positive,High workload,Yes,0
+SD108,2nd Year,Mechanical/Civil,Presentation,Moderate,High,5.0,1.0,6.8,Moderate,Usually plan,Moderate,Above 6 hours,6–8 hours,,Poor planning,No,1
+SD109,1st Year,CSE/IT,Theory/Written,Moderate,Low,7.0,3.0,,Moderate,Rarely plan,Low,4–6 hours,5–6 hours,Positive,Poor planning,No,2
+SD110,,Other,,Moderate,High,3.0,1.0,2.2,Moderate,Rarely plan,Low,4–6 hours,5–6 hours,Negative / delays,High workload,Yes,0
+SD111,2nd Year,ECE/EEE,Group Assignment,Moderate,Medium,7.0,5.0,4.6,Moderate,Usually plan,High,4–6 hours,Below 5 hours,Positive,Task difficulty,Yes,0
+SD112,1st Year,,Lab Record,Moderate,High,3.0,0.0,3.2,High,Usually plan,Moderate,4–6 hours,6–8 hours,Positive,Social media / phone,No,4
+SD113,2nd Year,CSE/IT,Presentation,Moderate,Medium,7.0,0.0,4.9,High,Rarely plan,High,2–4 hours,6–8 hours,Neutral,Social media / phone,Yes,-2
+ SD114 ,3rd Year,Other,Group Assignment,Difficult,Low,2.0,0.0,6.9,Moderate,Sometimes plan,Moderate,2–4 hours,Below 5 hours,Neutral,Poor planning,Yes,0
+ SD115 ,1st Year,CSE/IT,Presentation,Moderate,Low,5.0,0.0,1.6,High,Usually plan,High,2–4 hours,Below 5 hours,Neutral,Waiting for group members,Yes,0
+SD116,4th Year,CSE/IT,Programming,Easy,High,5.0,4.0,2.7,Moderate,Usually plan,Low,Above 6 hours,,Neutral,Poor planning,Yes,0
+SD117,3rd Year,CSE/IT,Lab Record,Moderate,Medium,7.0,6.0,4.6,Low,Sometimes plan,Low,2–4 hours,5–6 hours,Positive,Poor planning,No,2
+SD118,3rd Year,Mechanical/Civil,Programming,Difficult,Low,10.0,4.0,8.4,Moderate,Sometimes plan,High,2–4 hours,6–8 hours,Neutral,Social media / phone,No,0
+SD119,2nd Year,CSE/IT,Lab Record,Easy,High,2.0,0.0,5.9,High,Sometimes plan,High,4–6 hours,6–8 hours,Positive,Poor planning,Yes,0
+SD120,,Other,Group Assignment,Moderate,High,10.0,7.0,2.6,Low,Rarely plan,Moderate,2–4 hours,Above 8 hours,Positive,Poor planning,No,3
+SD121,3rd Year,ECE/EEE,Theory/Written,Difficult,Medium,10.0,2.0,,Moderate,Sometimes plan,Moderate,2–4 hours,5–6 hours,Positive,Poor planning,No,4
+SD122,3rd Year,CSE/IT,Theory/Written,Difficult,Medium,5.0,0.0,7.1, MODERATE,,medium-ish,,,Positive,High workload,,4
+SD123,1st Year,CSE/IT,PROGRAMMING ,Difficult,Low,7.0,2.0,5.1,High,Sometimes plan,Moderate,4–6 hours,Below 5 hours,Positive,High workload,No,1
+SD124,2nd Year,CSE/IT,Group Assignment,Moderate,High,5.0,1.0,2.8,Low,Sometimes plan,Moderate,4–6 hours,Above 8 hours,Neutral,High workload,No,0
+SD125,1st Year,ECE/EEE,Programming,Moderate,Medium,3.0,1.0,4.3,Moderate,Usually plan,High,Above 6 hours,Above 8 hours,Good,Task difficulty,No,1
+SD126,2nd Year,Mechanical/Civil,Programming,Moderate,High,7.0,2.0,5.5,High,Usually plan,Moderate,2–4 hours,6–8 hours,Positive,Social media / phone,No,0
+SD127,2nd Year,CSE/IT,Programming,Difficult,Medium,3.0,0.0,3.8,Moderate,Sometimes plan,High,Above 6 hours,6–8 hours,Neutral,Low motivation,Yes,-2
+SD128,1st Year,Mechanical/Civil,Programming,Moderate,Medium,10.0,8.0,6.2,Low,Sometimes plan,Low,Above 6 hours,5–6 hours,Positive,Task difficulty,No,0
+SD129,1st Year,CSE/IT,Theory/Written,Difficult,Medium,14.0,0.0,6.1,Low,Usually plan,Low,Above 6 hours,6–8 hours,Neutral,Low motivation,No,4
+SD130,3rd Year,Mechanical/Civil,Theory/Written,Moderate,Medium,10.0,2.0,6.3,Moderate,Sometimes plan,Moderate,4–6 hours,6–8 hours,Negative / delays,Task difficulty,Yes,-1
+SD131,1st Year,Other,Theory/Written,Moderate,High,7.0,2.0,4.3,Moderate,Sometimes plan,Moderate,4–6 hours,5–6 hours,Neutral,Social media / phone,Yes,0
+SD132,4th Year,Mechanical/Civil,Programming,Moderate,Medium,7.0,0.0,11.4,,Sometimes plan,Moderate,,6–8 hours,Negative / delays,Social media / phone,No,4
+SD133,3rd Year,ECE/EEE,Programming,Moderate,Medium,14.0,2.0,5.4,Moderate,Rarely plan,Low,4–6 hours,6–8 hours,Positive,Social media / phone,Yes,-2
+SD134,2nd Year,Mechanical/Civil,Theory/Written,Difficult,High,5.0,1.0,8.1,Moderate,Rarely plan,High,Below 2 hours,6–8 hours,Positive,Poor planning,Yes,0
+SD135,3rd Year,CSE/IT,Programming,Moderate,High,2.0,0.0,6.2,High,,High,Above 6 hours,6–8 hours,Neutral,Social media / phone,Yes,0
+SD136,1st Year,CSE/IT,Lab Record,Moderate,High,7.0,6.0,4.0,Moderate,Usually plan,High,4–6 hours,6–8 hours,Neutral,Poor planning,No,1
+ SD137 ,,CSE/IT,Programming,,Medium,5.0,1.0,5.1,,Sometimes plan,Low,Above 6 hours,6–8 hours,Negative / delays,Poor planning,No,2
+SD138,2nd Year,ECE/EEE,Theory/Written,Moderate,Medium,5.0,1.0,3.1,High,,Moderate,4–6 hours,5–6 hours,Good,Waiting for group members,No,3
+SD139,3rd Year,Mechanical/Civil,Theory/Written,Moderate,High,2.0,1.0,10.9,Moderate,,Moderate,Below 2 hours,5–6 hours,Neutral,Task difficulty,No,1
+SD140,1st Year,ECE/EEE,Theory/Written,Easy,Medium,7.0,2.0,5.1,High,Usually plan,Moderate,4–6 hours,Below 5 hours,Neutral,High workload,Yes,0
+SD141,2nd Year,Mechanical/Civil,Programming,Easy,Low,5.0,3.0,2.0,High,usually plan ,Moderate,4–6 hours,,,Social media / phone,Yes,0
+SD142,2nd Year,CSE/IT,Programming,Moderate,High,3.0,2.0,9.4,Low,Sometimes plan,Low,4–6 hours,6–8 hours,Positive,High workload,Yes,0
+SD143,4th Year,Mechanical/Civil,Group Assignment,Moderate,Medium,2.0,0.0,4.1,Moderate,Sometimes plan,Moderate,2–4 hours,6–8 hours,Negative / delays,Low motivation,No,2
+SD144,3rd Year,CSE/IT,Programming,Moderate,Medium,5.0,3.0,7.3,Moderate,Usually plan,Moderate,2–4 hours,5–6 hours,Positive,High workload,No,0
+SD145,2nd Year,CSE/IT,Theory/Written,Easy,High,10.0,4.0,0.9,Low,Rarely plan,,4–6 hours,5–6 hours,Negative / delays,High workload,Yes,0
+SD146,2nd Year,Mechanical/Civil,Theory/Written,Moderate,High,5.0,2.0,8.4,Moderate,Rarely plan,Moderate,4–6 hours,6–8 hours,Neutral,Social media / phone,No,1
+SD147,2nd Year,Other,Theory/Written,Moderate,Medium,7.0,5.0,5.7, MODERATE,Usually plan,Moderate,Above 6 hours,5–6 hours,Neutral,Social media / phone,No,1
+SD148,2nd Year,ECE/EEE,Theory/Written,Difficult,Medium,10.0,0.0,3.9,High,Rarely plan,Moderate,2–4 hours,Below 5 hours,Neutral,High workload,Yes,-1
+SD149,2nd Year,CSE/IT,Presentation,Difficult,Medium,5.0,0.0,6.9,High,Usually plan,Moderate,2–4 hours,6–8 hours,Negative / delays,Waiting for group members,No,1
+SD150,1st Year,ECE/EEE,Presentation,Moderate,Low,10.0,4.0,10.2,High,Rarely plan,Moderate,2–4 hours,5–6 hours,Positive,Social media / phone,No,3
+SD151,4th Year,CSE/IT,Programming,Moderate,High,99.0,1.0,3.1,Moderate,Rarely plan,medium-ish,4–6 hours,5–6 hours,Positive,Social media / phone,Yes,-1
+SD152,4th Year,Other,Theory/Written,Easy,High,7.0,4.0,2.4,Moderate,Usually plan,High,4–6 hours,6–8 hours,Neutral,Social media / phone,,3
+SD153,1st Year,Mechanical/Civil,Programming,Moderate,Medium,2.0,1.0,3.9,Moderate,Rarely plan,Moderate,4–6 hours,6–8 hours,Positive,Social media / phone,No,1
+SD154,3rd Year,CSE/IT,Theory/Written,Easy,Medium,2.0,0.0,3.9,Low,Rarely plan,Moderate,Above 6 hours,5–6 hours,,,Yes,-2
+SD155,1st Year,CSE/IT,Lab Record,Moderate,High,14.0,0.0,7.6,High,Rarely plan,High,2–4 hours,6–8 hours,Positive,High workload,Yes,0
+SD156,3rd Year,,Programming,Moderate,Low,10.0,2.0,5.8,Moderate,Rarely plan,Moderate,,Above 8 hours,Positive,Poor planning,Yes,-1
+SD157,2nd Year,Other,Theory/Written,Difficult,Medium,14.0,2.0,5.2,Moderate,Sometimes plan,High,Below 2 hours,6–8 hours,Positive,Social media / phone,No,4
+SD158,3rd Year,,Group Assignment,Moderate,Medium,14.0,13.0,5.3,High,Usually plan,High,2–4 hours,6–8 hours,Positive,Social media / phone,No,1
+SD159,3rd Year,Mechanical/Civil,Programming,Moderate,High,2.0,0.0,11.2,Moderate,Rarely plan,Low,4–6 hours,6–8 hours,Negative / delays,Poor planning,No,3
+SD160,3rd Year,ECE/EEE,,Moderate,Medium,10.0,1.0,6.4,Low,Sometimes plan,Moderate,Below 2 hours,6–8 hours,Positive,High workload,Yes,0
+SD161,,ECE/EEE,Lab Record,Difficult,High,7.0,2.0,5.5,Low,Sometimes plan,High,4–6 hours,6–8 hours,Negative / delays,Task difficulty,No,3
+SD162,4th Year,CSE/IT,PROGRAMMING ,Moderate,Medium,10.0,-5.0,3.9,Moderate,Sometimes plan,High,4–6 hours,6–8 hours,Negative / delays,High workload,No,4
+SD163,,Other,Programming,Moderate,High,2.0,0.0,5.1,High,Sometimes plan,Moderate,Above 6 hours,5–6 hours,Positive,Poor planning,Yes,0
+SD164,1st Year,CSE/IT,Programming,Moderate,Low,5.0,,7.6,Moderate,Usually plan,Low,4–6 hours,Below 5 hours,Neutral,Task difficulty,No,2
+SD165,3rd Year,ECE/EEE,Group Assignment,Moderate,Medium,10.0,4.0,2.9,High,Sometimes plan,Moderate,4–6 hours,6–8 hours,Neutral,Task difficulty,Yes,0
+SD166,2nd Year,ECE/EEE,,Difficult,Medium,10.0,0.0,8.3,High,Usually plan,Low,4–6 hours,Below 5 hours,Neutral,Social media / phone,Yes,0
+SD167,4th Year,ECE/EEE,Programming,Moderate,Medium,7.0,2.0,4.1,High,Sometimes plan,High,Below 2 hours,6–8 hours,Positive,High workload,No,1
+SD168,3rd Year,Other,Programming,Moderate,Medium,5.0,1.0,4.5,,Rarely plan,Moderate,2–4 hours,6–8 hours,Positive,High workload,No,0
+SD169,2nd Year,CSE/IT,Programming,Easy,Medium,5.0,2.0,15.8,Low,Sometimes plan,High,4–6 hours,Above 8 hours,Positive,Low motivation,No,3
+SD170,4th Year,ECE/EEE,Lab Record,Moderate,Medium,14.0,1.0,6.6,High,Sometimes plan,High,Above 6 hours,Below 5 hours,Neutral,Poor planning,Yes,0
+SD171,2nd Year,CSE/IT,Programming,Difficult,Low,7.0,0.0,4.6,Moderate,Sometimes plan,,Below 2 hours,6–8 hours,Negative / delays,Poor planning,No,3
+SD172,2nd Year,CSE/IT,Lab Record,Moderate,High,7.0,0.0,5.6,Moderate,Rarely plan,Moderate,4–6 hours,6–8 hours,Neutral,Social media / phone,No,3
+SD173,2nd Year,CSE/IT,Lab Record,Moderate,Medium,7.0,1.0,7.8,High,Sometimes plan,High,Above 6 hours,Below 5 hours,Neutral,Poor planning,Yes,-1
+SD174,4th Year,CSE/IT,Presentation,Difficult,High,5.0,0.0,7.9,Low,Sometimes plan,High,Above 6 hours,5–6 hours,Negative / delays,Social media / phone,No,3
+SD175,1st Year,CSE/IT,PROGRAMMING ,Difficult,High,7.0,0.0,2.5,High,Usually plan,High,4–6 hours,Below 5 hours,Neutral,Task difficulty,Yes,0
+SD176,1st Year,CSE/IT,Group Assignment,Moderate,Low,7.0,1.0,4.4,High,Usually plan,Low,4–6 hours,5–6 hours,Positive,Poor planning,Yess,0
+SD177,2nd Year,CSE/IT,Lab Record,Moderate,High,10.0,5.0,5.8,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Negative / delays,High workload,Yes,0
+SD178,4th Year,ECE/EEE,Programming,Moderate,High,14.0,6.0,5.5,Moderate,Rarely plan,Moderate,Above 6 hours,5–6 hours,Positive,Waiting for group members,Yess,-1
+SD179,,ECE/EEE,Presentation,Moderate,High,14.0,1.0,3.4,High,Sometimes plan,High,2–4 hours,6–8 hours,Positive,High workload,No,2
+SD180,3rd Year,CSE/IT,Group Assignment,Moderate,Medium,7.0,4.0,6.7,Moderate,Usually plan,Moderate,Above 6 hours,Below 5 hours,,High workload,No,3
+SD181,4th Year,CSE/IT,Programming,Moderate,Medium,7.0,1.0,8.4,High,Rarely plan,Moderate,Below 2 hours,5–6 hours,Negative / delays,High workload,Yes,0
+SD182,4th Year,CSE/IT,,Difficult,Low,7.0,1.0,2.9,High,Sometimes plan,Moderate,Above 6 hours,Below 5 hours,Positive,Poor planning,Yes,-2
+SD183,2nd Year,ECE/EEE,Theory/Written,,Medium,10.0,1.0,2.9,High,Rarely plan,Moderate,Below 2 hours,6–8 hours,Neutral,Poor planning,Yes,0
+SD184,2nd Year,CSE/IT,Lab Record,Difficult,High,7.0,4.0,6.9,Moderate,Usually plan,High,2–4 hours,5–6 hours,Positive,High workload,No,3
+ SD185 ,3rd Year,CSE/IT,Group Assignment,Difficult,High,7.0,1.0,8.3,Low,Sometimes plan,Moderate,Below 2 hours,6–8 hours,Positive,,Yes,-1
+SD186,3rd Year,CSE/IT,Theory/Written,Difficult,Low,10.0,6.0,4.4,Moderate,Rarely plan,Low,4–6 hours,5–6 hours,Good,Poor planning,No,4
+SD187,2nd Year,CSE/IT,Presentation,Difficult,High,7.0,2.0,2.5,,Usually plan,High,2–4 hours,Below 5 hours,Neutral,Poor planning,Yes,-1
+SD188,1st Year,CSE/IT,Theory/Written,Difficult,Medium,10.0,5.0,5.8,Moderate,Sometimes plan,High,2–4 hours,Above 8 hours,Negative / delays,Low motivation,No,4
+SD189,3rd Year,ECE/EEE,Presentation,Moderate,High,5.0,3.0,5.6, MODERATE,Rarely plan,Moderate,4–6 hours,Below 5 hours,Positive,Poor planning,Yes,0
+SD190,,ECE/EEE,Lab Record,Moderate,Low,7.0,,3.8,Moderate,Usually plan,Moderate,4–6 hours,Below 5 hours,Positive,Task difficulty,No,2
+SD191,4th Year,Mechanical/Civil,Programming,Moderate,High,7.0,2.0,7.9,High,Usually plan,,Above 6 hours,5–6 hours,Positive,Social media / phone,No,1
+SD192,2nd Year,ECE/EEE,Theory/Written,Moderate,High,2.0,,5.4,High,Sometimes plan,High,Above 6 hours,Above 8 hours,Positive,High workload,,0
+SD193,1st Year,ECE/EEE,Theory/Written,Moderate,Low,10.0,2.0,2.9,Moderate,Sometimes plan,Moderate,4–6 hours,6–8 hours,Neutral,Poor planning,Yess,0
+SD194,4th Year,,Programming,Moderate,Low,7.0,6.0,3.1,High,Usually plan,Moderate,2–4 hours,6–8 hours,,Poor planning,No,1
+SD195,1st Year,Mechanical/Civil,PROGRAMMING ,Moderate,High,3.0,2.0,4.5,Moderate,Sometimes plan,Moderate,2–4 hours,Above 8 hours,Neutral,High workload,No,1
+SD196,1st Year,ECE/EEE,Theory/Written,Moderate,Medium,10.0,2.0,3.6,Moderate,Rarely plan,Low,Above 6 hours,Below 5 hours,Neutral,High workload,No,4
+SD197,3rd Year,CSE/IT,Programming,Moderate,Medium,10.0,5.0,1.5,Low,Sometimes plan,High,,Above 8 hours,Neutral,Poor planning,Yes,0
+SD198,,ECE/EEE,Programming,Difficult,High,10.0,2.0,6.4,High,Sometimes plan,Low,4–6 hours,,Positive,High workload,Yes,0
+SD199,1st Year,CSE/IT,Lab Record,Difficult,Medium,5.0,1.0,4.5,High,Rarely plan,Low,Above 6 hours,6–8 hours,Positive,,Yes,-2
+SD200,2nd Year,ECE/EEE,Lab Record,Easy,Medium,10.0,0.0,2.8,High,Sometimes plan,High,Above 6 hours,6–8 hours,Negative / delays,Social media / phone,No,0
+SD201,3rd Year,Mechanical/Civil,Presentation,Easy,Medium,5.0,0.0,1.6,High,Rarely plan,High,4–6 hours,5–6 hours,Neutral,High workload,Yes,0
+SD202,4th Year,,Theory/Written,Moderate,Low,7.0,1.0,10.4,High,Sometimes plan,High,4–6 hours,,Negative / delays,Poor planning,No,0
+SD203,2nd Year,Other,Group Assignment,Difficult,High,2.0,0.0,7.6,Moderate,Rarely plan,Moderate,4–6 hours,5–6 hours,Negative / delays,,No,3
+SD204, FIRST YEAR ,ECE/EEE,Lab Record,Difficult,Medium,7.0,1.0,13.2,Moderate,Sometimes plan,Moderate,Above 6 hours,Above 8 hours,Neutral,Poor planning,Yes,-1
+SD205,1st Year,ECE/EEE,Programming,Easy,Medium,10.0,,3.0,Moderate,Usually plan,Moderate,Below 2 hours,5–6 hours,,Social media / phone,No,2
+SD206,1st Year,Mechanical/Civil,Programming,Difficult,Medium,7.0,0.0,7.8,High,Rarely plan,medium-ish,2–4 hours,6–8 hours,Neutral,,Yes,-1
+SD207,1st Year,CSE/IT,Lab Record,Easy,High,7.0,1.0,4.5,Low,Sometimes plan,Moderate,4–6 hours,Above 8 hours,Positive,Social media / phone,No,2
+SD208,3rd Year,Mechanical/Civil,Programming,Moderate,Low,10.0,5.0,3.0,Moderate,Usually plan,,2–4 hours,Below 5 hours,Positive,Social media / phone,No,4
+SD209,1st Year,ECE/EEE,Theory/Written,Difficult,High,7.0,1.0,5.0,High,Usually plan,medium-ish,4–6 hours,Above 8 hours,Positive,Low motivation,No,1
+SD210,2nd Year,CSE/IT,Group Assignment,Moderate,High,5.0,0.0,6.3,Moderate,Sometimes plan,High,4–6 hours,6–8 hours,Positive,Social media / phone,Yes,0
+SD211,3rd Year,CSE/IT,Programming,Easy,High,14.0,1.0,1.6,High,Usually plan,High,Above 6 hours,6–8 hours,,Task difficulty,No,1
+SD212,3rd Year,Mechanical/Civil,Programming,Moderate,High,7.0,1.0,7.9,Moderate,,Low,Above 6 hours,5–6 hours,Neutral,Poor planning,No,3
+SD213,1st Year,CSE/IT,Group Assignment,Moderate,High,14.0,6.0,4.9,High,Usually plan,Moderate,4–6 hours,6–8 hours,Neutral,Social media / phone,No,0
+SD214,3rd Year,CSE/IT,Lab Record,Difficult,High,14.0,1.0,,High,,Moderate,Above 6 hours,6–8 hours,Neutral,Poor planning,Yes,0
+SD215,3rd Year,CSE/IT,Programming,Difficult,Medium,14.0,1.0,6.9,Moderate,,Moderate,2–4 hours,6–8 hours,Positive,Social media / phone,Yess,0
+SD216,3rd Year,CSE/IT,Group Assignment,Easy,High,10.0,1.0,0.9,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Neutral,High workload,No,1
+SD217,1st Year,CSE/IT,Group Assignment,Easy,Medium,7.0,0.0,3.7,Moderate,Sometimes plan,Low,2–4 hours,,Positive,Low motivation,Yes,0
+SD218,1st Year,Mechanical/Civil,Theory/Written,,Medium,3.0,0.0,9.3,Moderate,Usually plan,High,Above 6 hours,6–8 hours,Positive,High workload,Yes,0
+SD219,4th Year,CSE/IT,,Moderate,High,7.0,1.0,4.9, MODERATE,Sometimes plan,Moderate,Above 6 hours,Below 5 hours,Positive,High workload,Yes,0
+SD220,2nd Year,Mechanical/Civil,Theory/Written,Difficult,High,,1.0,5.8,High,Sometimes plan,High,Above 6 hours,6–8 hours,Positive,Poor planning,Yes,0
+SD221,2nd Year,Mechanical/Civil,Programming,Moderate,High,7.0,7.0,4.9,Low,Sometimes plan,,Above 6 hours,Above 8 hours,Positive,Poor planning,No,4
+SD222,2nd Year,CSE/IT,Lab Record,Easy,Medium,10.0,,0.7,Moderate,Usually plan,Low,Above 6 hours,Below 5 hours,Negative / delays,Task difficulty,Yes,0
+SD223,3rd Year,CSE/IT,Theory/Written,Difficult,Medium,3.0,,9.8,Moderate,Usually plan,Moderate,2–4 hours,5–6 hours,Neutral,Poor planning,No,2
+SD224,4th Year,ECE/EEE,Lab Record,Easy,Medium,,4.0,0.5,Moderate,,Low,Above 6 hours,6–8 hours,Neutral,Poor planning,No,2
+SD225,2nd Year,CSE/IT,Presentation,Moderate,Medium,7.0,6.0,9.6,Moderate,Sometimes plan,Moderate,4–6 hours,Below 5 hours,Positive,Waiting for group members,Yes,0
+SD226,4th Year,CSE/IT,Programming,Moderate,Medium,7.0,,,Low,Sometimes plan,High,4–6 hours,6–8 hours,Negative / delays,Waiting for group members,No,3
+SD227,,Other,Lab Record,Moderate,Low,3.0,1.0,5.8,Moderate,Rarely plan,Moderate,4–6 hours,6–8 hours,Neutral,High workload,No,2
+SD228,3rd Year,Other,Programming,Moderate,Low,3.0,0.0,1.4,High,Sometimes plan,Moderate,2–4 hours,6–8 hours,Positive,Social media / phone,No,3
+SD229,3rd Year,Mechanical/Civil,Group Assignment,Moderate,High,10.0,0.0,6.9,Low,Sometimes plan,,2–4 hours,5–6 hours,Neutral,Low motivation,Yes,0
+SD230,1st Year,CSE/IT,Programming,Difficult,Medium,7.0,2.0,7.6,Moderate,Sometimes plan,Moderate,2–4 hours,6–8 hours,Neutral,Poor planning,Yes,0
+SD231,1st Year,ECE/EEE,Lab Record,,High,2.0,1.0,7.3,High,Usually plan,Moderate,2–4 hours,6–8 hours,Neutral,Social media / phone,No,3
+SD232,,Mechanical/Civil,Lab Record,Moderate,High,2.0,0.0,1.3,Low,Sometimes plan,Moderate,4–6 hours,5–6 hours,Positive,Social media / phone,Yes,0
+SD233,4th Year,CSE/IT,Theory/Written,Easy,Low,7.0,1.0,2.1,High,Sometimes plan,High,Above 6 hours,6–8 hours,Neutral,,No,0
+SD234,3rd Year,ECE/EEE,Lab Record,Moderate,Medium,3.0,0.0,5.6,Moderate,Sometimes plan,Low,4–6 hours,6–8 hours,Positive,Low motivation,No,1
+SD235,4th Year,CSE/IT,Lab Record,Difficult,Medium,7.0,0.0,9.7,High,Usually plan,Moderate,4–6 hours,6–8 hours,Good,High workload,Yes,0
+SD236,3rd Year,CSE/IT,Lab Record,Moderate,High,10.0,0.0,2.5,High,Rarely plan,High,4–6 hours,6–8 hours,Positive,Poor planning,Yes,0
+SD237,2nd Year,ECE/EEE,Presentation,Moderate,Medium,5.0,,2.6,High,Rarely plan,High,4–6 hours,5–6 hours,Negative / delays,Social media / phone,No,1
+SD238,3rd Year,CSE/IT,Group Assignment,Moderate,Medium,7.0,0.0,5.4,Moderate,Usually plan,,2–4 hours,Below 5 hours,Positive,Poor planning,No,1
+SD239,1st Year,CSE/IT,Theory/Written,Easy,High,,100.0,15.0,Moderate,Sometimes plan,Moderate,Above 6 hours,5–6 hours,Positive,Low motivation,,4
+SD240,1st Year,Mechanical/Civil,Theory/Written,Moderate,High,5.0,3.0,3.0,High,Rarely plan,Low,2–4 hours,Below 5 hours,Good,Poor planning,Yes,0
+SD241,4th Year,Other,Programming,Moderate,Medium,14.0,7.0,3.6,Moderate,Sometimes plan,Low,4–6 hours,Above 8 hours,Negative / delays,Poor planning,Yes,0
+SD242,3rd Year,ECE/EEE,Presentation,Difficult,Low,7.0,4.0,4.6,Moderate,Rarely plan,Low,Above 6 hours,5–6 hours,Neutral,High workload,,3
+SD243,1st Year,Mechanical/Civil,Theory/Written,Difficult,Medium,14.0,1.0,5.5,Low,Sometimes plan,High,4–6 hours,6–8 hours,Negative / delays,Social media / phone,No,4
+SD244,2nd Year,Other,Theory/Written,Difficult,Low,5.0,0.0,10.1,High,Rarely plan,Moderate,Above 6 hours,5–6 hours,Positive,Task difficulty,No,0
+SD245,3rd Year,CSE/IT,Programming,Moderate,Medium,,2.0,4.3,Moderate,Rarely plan,High,2–4 hours,5–6 hours,Positive,Poor planning,No,1
+SD246,4th Year,CSE/IT,Group Assignment,,Medium,7.0,5.0,16.6,,Usually plan,Low,Above 6 hours,6–8 hours,Neutral,Low motivation,Yes,-2
+SD247,3rd Year,,Theory/Written,Difficult,High,7.0,0.0,6.1,High,Sometimes plan,,4–6 hours,5–6 hours,Positive,Poor planning,No,0
+SD248,,CSE/IT,Lab Record,Difficult,Medium,14.0,0.0,10.6,Moderate,Sometimes plan,High,Above 6 hours,6–8 hours,Negative / delays,Poor planning,Yes,0
+ SD249 ,2nd Year,Mechanical/Civil,Programming,Moderate,High,,2.0,3.7,Moderate,Usually plan,Low,4–6 hours,Above 8 hours,Negative / delays,Social media / phone,Yes,0
+SD250,2nd Year,CSE/IT,Group Assignment,Difficult,Medium,10.0,1.0,3.3,Moderate,Sometimes plan,Low,Above 6 hours,6–8 hours,Neutral,Poor planning,Yes,0
+SD251,3rd Year,CSE/IT,Programming,Easy,High,10.0,0.0,3.6,Moderate,Rarely plan,Low,Above 6 hours,,Negative / delays,High workload,Yes,-2
+SD252,4th Year,CSE/IT,Programming,Difficult,High,7.0,2.0,7.4,Moderate,Usually plan,High,4–6 hours,6–8 hours,Neutral,Poor planning,No,0
+SD253,2nd Year,CSE/IT,Group Assignment,Easy,High,5.0,0.0,2.1,High,Sometimes plan,Moderate,Above 6 hours,5–6 hours,Positive,Poor planning,Yess,0
+SD254,2nd Year,Other,,Easy,High,7.0,0.0,7.7,High,Rarely plan,Moderate,Above 6 hours,Above 8 hours,Neutral,,No,2
+SD255,1st Year,CSE/IT,Programming,Moderate,Medium,5.0,2.0,3.3,Moderate,Sometimes plan,Moderate,4–6 hours,6–8 hours,Positive,Poor planning,No,1
+SD256,3rd Year,CSE/IT,Theory/Written,,Low,10.0,0.0,1.6,Moderate,Sometimes plan,High,Above 6 hours,5–6 hours,,High workload,No,4
+SD257,4th Year,CSE/IT,Presentation,Easy,Medium,7.0,2.0,,Low,Rarely plan,Moderate,4–6 hours,5–6 hours,Positive,Task difficulty,No,1
+SD258,1st Year,ECE/EEE,Group Assignment,Easy,Medium,14.0,0.0,2.0,High,Sometimes plan,Moderate,4–6 hours,Below 5 hours,Positive,,Yes,0
+SD259, FIRST YEAR ,ECE/EEE,Theory/Written,Moderate,High,7.0,0.0,3.3,High,Usually plan,High,2–4 hours,5–6 hours,Neutral,Task difficulty,Yes,0
+SD260,3rd Year,ECE/EEE,Theory/Written,Difficult,Medium,7.0,5.0,8.0,High,,Low,2–4 hours,Above 8 hours,Positive,Social media / phone,Yes,0
+SD261, FIRST YEAR ,CSE/IT,Presentation,Easy,High,10.0,0.0,2.9,Moderate,Rarely plan,,Above 6 hours,6–8 hours,Positive,Social media / phone,Yes,0
+SD262,4th Year,CSE/IT,,Moderate,Medium,7.0,1.0,2.4,Low,Usually plan,Low,4–6 hours,Above 8 hours,Neutral,Poor planning,No,4
+SD263,2nd Year,Mechanical/Civil,Presentation,Difficult,Medium,14.0,1.0,4.4,Moderate,Sometimes plan,Moderate,4–6 hours,,Positive,Low motivation,No,0
+SD264,1st Year,ECE/EEE,Lab Record,Easy,Medium,3.0,2.0,11.7,Low,Usually plan,High,2–4 hours,,Neutral,High workload,No,2
+ SD265 ,4th Year,ECE/EEE,PROGRAMMING ,Easy,High,14.0,1.0,5.5,Low,Sometimes plan,High,4–6 hours,5–6 hours,Positive,Social media / phone,Yes,0
+SD266,1st Year,ECE/EEE,Group Assignment,Difficult,High,,0.0,8.3,Low,Rarely plan,High,Above 6 hours,6–8 hours,Positive,Waiting for group members,Yess,0
+SD267,2nd Year,Mechanical/Civil,,Difficult,Medium,10.0,,6.5,High,Sometimes plan,Moderate,Above 6 hours,5–6 hours,Positive,Social media / phone,No,3
+SD268,1st Year,CSE/IT,Presentation,Moderate,Medium,7.0,1.0,5.8,Low,Rarely plan,Moderate,Below 2 hours,5–6 hours,Neutral,Low motivation,Yes,0
+SD269,1st Year,,Programming,,High,10.0,2.0,4.8,Low,Usually plan,Moderate,4–6 hours,6–8 hours,Negative / delays,Task difficulty,No,1
+SD270,1st Year,ECE/EEE,Programming,Easy,Medium,5.0,3.0,4.1,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Positive,Low motivation,No,1
+SD271,1st Year,CSE/IT,Presentation,Moderate,High,10.0,0.0,1.3,Moderate,,Moderate,4–6 hours,6–8 hours,Negative / delays,,No,1
+SD272,1st Year,Mechanical/Civil,Programming,Difficult,Medium,3.0,0.0,9.0,,Sometimes plan,Moderate,4–6 hours,6–8 hours,Neutral,Waiting for group members,Yes,0
+SD273,1st Year,ECE/EEE,Group Assignment,Moderate,Low,5.0,0.0,3.5,Moderate,Sometimes plan,Moderate,4–6 hours,Below 5 hours,Neutral,Poor planning,No,1
+SD274,3rd Year,Mechanical/Civil,Theory/Written,Difficult,Medium,7.0,0.0,3.4,High,Rarely plan,Moderate,4–6 hours,Above 8 hours,Neutral,Task difficulty,Yes,0
+SD275,3rd Year,Mechanical/Civil,Lab Record,Moderate,Medium,5.0,5.0,5.0,,Sometimes plan,Moderate,,6–8 hours,Neutral,Low motivation,Yes,0
+SD276,2nd Year,ECE/EEE,Group Assignment,Difficult,Medium,5.0,1.0,5.3,Moderate,Sometimes plan,Low,4–6 hours,6–8 hours,Negative / delays,,No,0
+SD277,2nd Year,Other,Theory/Written,Moderate,Medium,10.0,0.0,7.6,Moderate,Rarely plan,High,4–6 hours,6–8 hours,Neutral,Poor planning,No,2
+SD278,2nd Year,ECE/EEE,Theory/Written,Moderate,High,5.0,1.0,4.3,Moderate,Usually plan,Moderate,Above 6 hours,6–8 hours,Neutral,Waiting for group members,Yes,0
+SD279,4th Year,Mechanical/Civil,Lab Record,Moderate,Medium,10.0,9.0,3.1,Moderate,Sometimes plan,Low,Above 6 hours,6–8 hours,Positive,Poor planning,No,1
+SD280,4th Year,CSE/IT,Lab Record,Moderate,Medium,2.0,0.0,4.4,Moderate,usually plan ,High,2–4 hours,6–8 hours,Positive,Social media / phone,Yes,0
+SD281,1st Year,ECE/EEE,Theory/Written,Difficult,Medium,10.0,5.0,11.2,Low,Sometimes plan,,Above 6 hours,6–8 hours,Neutral,Social media / phone,No,3
+SD282,1st Year,ECE/EEE,Lab Record,Easy,Low,10.0,0.0,7.0,High,Usually plan,Moderate,Above 6 hours,5–6 hours,Positive,Poor planning,No,1
+SD283,1st Year,CSE/IT,Group Assignment,Easy,Medium,5.0,2.0,5.5, MODERATE,Sometimes plan,Low,2–4 hours,Below 5 hours,Positive,Task difficulty,No,3
+SD284,2nd Year,CSE/IT,,Easy,Medium,10.0,9.0,7.2,Low,Usually plan,Low,4–6 hours,6–8 hours,Positive,Poor planning,No,0
+SD285,3rd Year,Other,Programming,Easy,High,14.0,12.0,5.8,Moderate,Sometimes plan,Low,2–4 hours,Below 5 hours,Positive,Task difficulty,No,0
+SD286,2nd Year,ECE/EEE,Theory/Written,Difficult,Low,10.0,1.0,3.9,,Usually plan,High,Above 6 hours,,Neutral,Low motivation,No,2
+SD287,,,Theory/Written,Moderate,High,5.0,1.0,7.0,Moderate,Sometimes plan,,2–4 hours,Below 5 hours,Neutral,Social media / phone,No,1
+SD288,2nd Year,CSE/IT,Programming,Difficult,Medium,7.0,5.0,,Moderate,Sometimes plan,Low,4–6 hours,6–8 hours,Neutral,Task difficulty,No,3
+SD289,2nd Year,CSE/IT,Programming,Easy,High,10.0,1.0,8.1,High,Sometimes plan,High,2–4 hours,5–6 hours,Positive,,Yes,0
+SD290,1st Year,CSE/IT,Lab Record,Moderate,Medium,-3.0,5.0,2.3,Low,Sometimes plan,Low,4–6 hours,6–8 hours,Neutral,,No,1
+SD291,4th Year,Other,Theory/Written,Moderate,Low,10.0,1.0,3.3,High,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Positive,Waiting for group members,Yes,0
+SD292,1st Year,CSE/IT,Group Assignment,Moderate,High,5.0,0.0,3.0,Moderate,Rarely plan,High,4–6 hours,6–8 hours,Neutral,Poor planning,No,0
+SD293,4th Year,CSE/IT,Programming,Difficult,High,10.0,2.0,5.0, MODERATE,Sometimes plan,Moderate,Above 6 hours,,Neutral,Task difficulty,Yes,-1
+SD294,1st Year,ECE/EEE,Programming,Difficult,High,3.0,1.0,7.1,Moderate,Usually plan,Low,Above 6 hours,6–8 hours,Neutral,High workload,Yes,-1
+SD295,4th Year,CSE/IT,Presentation,Difficult,Medium,2.0,1.0,6.2,High,Rarely plan,Moderate,Above 6 hours,6–8 hours,,High workload,No,2
+SD296,4th Year,CSE/IT,Group Assignment,Moderate,High,14.0,0.0,4.9,Moderate,Sometimes plan,High,2–4 hours,6–8 hours,Negative / delays,High workload,Yes,0
+SD297,4th Year,Mechanical/Civil,Theory/Written,,High,10.0,6.0,1.9, MODERATE,Usually plan,Moderate,Above 6 hours,6–8 hours,Neutral,Social media / phone,No,4
+SD298,3rd Year,ECE/EEE,Programming,Moderate,High,14.0,2.0,3.2,Moderate,Sometimes plan,Moderate,Below 2 hours,5–6 hours,Neutral,High workload,No,1
+SD299,3rd Year,Other,Programming,Moderate,Medium,14.0,8.0,,Moderate,,Low,4–6 hours,Above 8 hours,Neutral,Poor planning,Yes,0
+SD300,3rd Year,ECE/EEE,Theory/Written,difficult ,High,,4.0,9.8,Moderate,,Moderate,Above 6 hours,Below 5 hours,Positive,,Yes,0
+SD191,4th Year,Mechanical/Civil,Programming,,High,7.0,2.0,7.9,High,Usually plan,High,Above 6 hours,5–6 hours,Positive,Social media / phone,No,1
+SD065,3rd Year,ECE/EEE,Theory/Written,Difficult,Medium,5.0,0.0,4.5,High,Sometimes plan,High,2–4 hours,Below 5 hours,Neutral,Social media / phone,No,4
+SD117,3rd Year,CSE/IT,Lab Record,Moderate,Medium,7.0,6.0,4.6,Low,Sometimes plan,Low,2–4 hours,5–6 hours,Positive,Poor planning,No,2
+SD126,2nd Year,Mechanical/Civil,Programming,Moderate,High,7.0,2.0,5.5,High,Usually plan,Moderate,2–4 hours,6–8 hours,,Social media / phone,No,0
+SD262,4th Year,CSE/IT,Presentation,Moderate,Medium,7.0,1.0,2.4,Low,Usually plan,Low,4–6 hours,Above 8 hours,Neutral,Poor planning,No,4
+SD222,2nd Year,,Lab Record,Easy,Medium,10.0,1.0,0.7, MODERATE,,Low,Above 6 hours,Below 5 hours,Negative / delays,Task difficulty,Yes,0
+SD206,,Mechanical/Civil,Programming,Difficult,Medium,7.0,0.0,7.8,High,Rarely plan,Moderate,2–4 hours,6–8 hours,Neutral,Poor planning,Yes,-1
+SD176,1st Year,CSE/IT,Group Assignment,Moderate,Low,7.0,,4.4,High,usually plan ,Low,4–6 hours,5–6 hours,Positive,Poor planning,Yes,0
+SD199,1st Year,CSE/IT,Lab Record,difficult ,Medium,5.0,1.0,4.5,High,Rarely plan,Low,Above 6 hours,6–8 hours,Positive,Social media / phone,Yes,-2
+SD291,,Other,Theory/Written,Moderate,Low,,1.0,3.3,High,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Good,,Yess,0
+SD014,4th Year,CSE/IT,Group Assignment,Difficult,Medium,7.0,2.0,7.2,High,Usually plan,Moderate,4–6 hours,Below 5 hours,Neutral,Low motivation,Yes,0
+SD122,3rd Year,CSE/IT,Theory/Written,Difficult,Medium,5.0,0.0,7.1, MODERATE,Sometimes plan,Moderate,4–6 hours,6–8 hours,Positive,High workload,No,4
+SD166,2nd Year,ECE/EEE,,Difficult,Medium,10.0,0.0,8.3,High,Usually plan,Low,4–6 hours,Below 5 hours,Neutral,Social media / phone,Yes,0
+SD225,2nd Year,CSE/IT,Presentation,Moderate,Medium,7.0,6.0,9.6,Moderate,Sometimes plan,Moderate,4–6 hours,Below 5 hours,Positive,Waiting for group members,Yes,0
+SD072,,CSE/IT,Lab Record,Easy,Medium,2.0,0.0,2.2,Moderate,Sometimes plan,Moderate,Above 6 hours,6–8 hours,Negative / delays,High workload,Yes,0
+SD060,1st Year,ECE/EEE,Theory/Written,Moderate,High,7.0,7.0,1.9,High,Usually plan,Low,4–6 hours,6–8 hours,Positive,Poor planning,No,2
+SD099,1st Year,CSE/IT,Lab Record,difficult ,High,7.0,3.0,7.9,High,Usually plan,medium-ish,Above 6 hours,6–8 hours,Positive,Poor planning,No,4
+SD233,4th Year,CSE/IT,Theory/Written,Easy,Low,7.0,1.0,2.1,High,Sometimes plan,High,Above 6 hours,6–8 hours,Neutral,,No,0
+SD102,3rd Year,Other,Theory/Written,Moderate,Medium,10.0,7.0,12.5,Low,Usually plan,High,4–6 hours,6–8 hours,Good,Social media / phone,No,1
+SD097,2nd Year,Mechanical/Civil,Presentation,Moderate,Low,2.0,1.0,,Low,Sometimes plan,Low,4–6 hours,6–8 hours,Positive,Low motivation,Yes,0
+SD202,4th Year,,Theory/Written,Moderate,Low,7.0,1.0,10.4,High,Sometimes plan,High,4–6 hours,,Negative / delays,Poor planning,No,0
+SD177,2nd Year,CSE/IT,Lab Record,Moderate,High,10.0,5.0,5.8,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Negative / delays,High workload,Yes,0
+SD270,1st Year,ECE/EEE,Programming,Easy,Medium,5.0,3.0,4.1,High,Sometimes plan,Moderate,4–6 hours,5–6 hours,Positive,Low motivation,No,1
+SD214,3rd Year,CSE/IT,Lab Record,Difficult,High,14.0,1.0,,High,,Moderate,Above 6 hours,6–8 hours,Neutral,Poor planning,Yes,0

@@ -1,0 +1,16 @@
+Column,Method,Filled_Count,Fill_Value
+Time_Given_Days,Median,13,7.0
+Started_Days_Before_Deadline,Median,19,1.0
+Preparation_Hours,Median,23,5.1
+Study_Year,Mode,18,3rd Year
+Branch,Mode,12,CSE/IT
+Assignment_Type,Mode,15,Programming
+Difficulty,Mode,21,Moderate
+Workload,Mode,13,Moderate
+Planning_Habit,Mode,23,Sometimes plan
+Distraction_Level,Mode,26,Moderate
+Daily_Screen_Time,Mode,12,4–6 hours
+Sleep_Duration,Mode,14,6–8 hours
+Peer_Group_Effect,Mode,28,Neutral
+Main_Delay_Reason,Mode,19,Poor planning
+Submitted_Late,Mode,20,No

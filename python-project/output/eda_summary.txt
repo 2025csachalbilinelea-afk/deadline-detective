@@ -1,0 +1,8 @@
+DEADLINE DETECTIVES - EDA SUMMARY
+Total cleaned records: 310
+Last-minute starts (within 2 days): 77.1%
+Late submissions: 10.6%
+Average preparation hours: 5.42
+Most frequent delay reason: Poor planning
+
+Note: This project dataset is synthetic demonstration data. These results do not represent actual student survey findings.
